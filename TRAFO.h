@@ -45,7 +45,7 @@ public:
   };
 
   float getTrafoFactor()
-  { 
+  {
     return _trafoFactor;
   };
 
@@ -126,15 +126,20 @@ public:
     return rms;
   };
 
-/*
- * RMS based upon peak2peak, slightly off during 1st tests.
- *
-  float getRMS2()
-  {
-    rms = getPTP() * (1.0 / (2.0 * sqrt(2.0)));
-    return rms;
-  };
-*/
+  //  voltage at the MCU side.
+  //
+  // float getRMSmcu()
+  // {
+  //   return getRMS() / _trafoFactor;
+  // };
+
+  //  RMS based upon peak2peak, slightly off during 1st tests.
+  //
+  // float getRMS2()
+  // {
+  //   rms = getPTP() * (1.0 / (2.0 * sqrt(2.0)));
+  //   return rms;
+  // };
 
   float getPTP()
   {

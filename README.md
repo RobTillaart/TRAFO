@@ -92,10 +92,13 @@ This was determined by providing AC and measure it with a calibrated DMM. See be
 
 ### Calibration
 
+For process see below.
+
 - **void setTrafoFactor(float trafoFactor)** idem, used for adjust calibration, without
 need to call **begin()** again. 
 - **float getTrafoFactor()** idem.
-- **float getVoltsPerStep()** indication of the accuracy.
+- **float getVoltagePerStep()** returns the ```maxVoltage x trafoFactor / steps```.
+Step size is an indication of the maximum accuracy feasible.
 
 
 ### Measurements
@@ -127,7 +130,6 @@ faster and uses more program memory.
 
 - **int32_t getADC()** call the readADC given in **begin()**.
 returns raw units.
-- **float getVoltagePerStep()** returns the ```maxVoltage x trafoFactor / steps```.
 - **int32_t getZeroPoint()** last determined zero point (in ADC units).
 
 
